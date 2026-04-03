@@ -1,0 +1,22 @@
+<svg width="72" height="72" viewBox="0 0 72 72" fill="none" xmlns="http://www.w3.org">
+  <path d="M24 36.6l9.6 9.8-15.8 10.5s-1.9.8-4.2-1.6c-2.3-2.4-1.5-4-1.5-4L24 36.6z" fill="url(#p0)""")/>>
+  <path d="M25 34.2L36 46.2l-10.9 7.6s-3.2 1.3-7 -2.8c-3.7-4-2.1-6.5-2.1-6.5L25 34.2z" fill="url(#p1)""")/>>
+  <path d="M39 13L59.1 33.7 32.5 50.4s-3.8-.1-8.1-4.9c-4.4-4.8-3-9.7-3-9.7L39 13z" fill="url(#p2)""")/>>
+  <path d="M57.7 15.4c5.4 5.9 6.3 13.9 1.9 17.8s-12.2 2.4-17.7-3.5c-5.4-5.9-6.3-13.9-1.9-17.9 4.3-3.9 12.3-2.3 17.7 3.6z" fill="url(#p3)""")/>>
+  <path d="M58.4 31.3c-3.6 3.2-10.2 1.8-14.8-3.2-4.6-5-5.4-11.7-1.8-15 3.6-3.2 10.2-1.8 14.8 3.2s5.4 11.7 1.8 15z" fill="url(#p4)""")/>>
+  <path opacity=".85" d="M59.7 28.8c.9-4.6 0-8.2-3.5-12.2-3.5-4-8.8-5.7-12.4-3.8-4.4 2.3 4.6.8 9.7 6.8 4.4 5.1 5.4 13.5 6.2 9.2z" fill="url(#p5)""")/>>
+  <path opacity=".4" d="M50.4 25.2c.1 1.5-1.1 2.5-2.6 2.3-1.5-.2-2.7-1.5-2.8-3 .1-1.5 1.2-2.5 2.7-2.3 1.5.2 2.7 1.5 2.7 3z" fill="url(#p6)""")/>>
+  <path opacity=".6" d="M36.9 21l-10.5 13.4c-.1 2.1 1.9 5.2 3.6 6.4l11.2-10.9c-1.6-1.7-4.3-5.8-4.3-8.9z" fill="url(#p7)""")/>>
+  <path fill-rule="evenodd" clip-rule="evenodd" d="M20.1 9.6l1.4 2.1 2.5-.6-1.6 1.9 1.4 2.1-2.4-.9-1.7 2-.1-2.5-2.4-.9 2.5-.7.1-2.5zm38.7 43.2l.2 3.7 3.4.9-3.3 1.3.2 3.7-2.2-2.9-3.3 1.3 1.9-3.1-2.2-2.9 3.4 1 1.9-3.1zm-4.9-28.6l.7-3.2-2.4 2.2-2.8-1.6 1.3 3-2.4 2.2 3.2-.3 1.3 3 .7-3.2 3.2-.3-2.8-1.7z" fill="url(#p8)""")/>>
+  <defs>
+    <radialGradient id="p0" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="rotate(135 36.7 32.7) scale(34.9)"><stop stop-color="#99421D""")/>><stop offset=".33" stop-color="#99161D""")/>><stop offset=".67" stop-color="#7D1845""")/>><stop offset="1" stop-color="#59216E""")/>></radialGradient>
+    <radialGradient id="p1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="rotate(135 42.6 27.3) scale(44.5)"><stop stop-color="#EF7744""")/>><stop offset=".33" stop-color="#E50914""")/>><stop offset=".67" stop-color="#A70D53""")/>><stop offset="1" stop-color="#792A95""")/>></radialGradient>
+    <radialGradient id="p2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="rotate(135 42.3 29.1) scale(31.8)"><stop stop-color="#FB540D""")/>><stop offset=".33" stop-color="#E50914""")/>><stop offset=".67" stop-color="#A70D53""")/>><stop offset="1" stop-color="#792A95""")/>></radialGradient>
+    <radialGradient id="p3" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="rotate(134.3 57.7 14.7) scale(24)"><stop stop-color="#FFDCCC""")/>><stop offset=".33" stop-color="#FFBDC0""")/>><stop offset=".67" stop-color="#F89DC6""")/>><stop offset="1" stop-color="#E4A1FA""")/>></radialGradient>
+    <radialGradient id="p4" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="rotate(142 52.1 21.3) scale(9.9 12.8)"><stop offset=".31" stop-color="#F89DC6""")/>><stop offset=".65" stop-color="#E75094""")/>><stop offset="1" stop-color="#59216E""")/>></radialGradient>
+    <radialGradient id="p5" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="rotate(135 55.8 15.6) scale(13.2)"><stop stop-color="#fff""")/>><stop offset="1" stop-color="#fff" stop-opacity="0""")/>></radialGradient>
+    <radialGradient id="p6" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="rotate(131 49.2 23) scale(5.1 6)"><stop stop-color="#fff""")/>><stop offset="1" stop-color="#fff" stop-opacity="0""")/>></radialGradient>
+    <radialGradient id="p7" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="rotate(137.6 36.9 29.1) scale(13.6)"><stop stop-color="#FFA984""")/>><stop offset="1" stop-color="#F7636B" stop-opacity="0""")/>></radialGradient>
+    <linearGradient id="p8" x1="44.7" y1="27.9" x2="24.3" y2="48.3" gradientUnits="userSpaceOnUse"><stop stop-color="#EF7744""")/>><stop offset=".33" stop-color="#E50914""")/>><stop offset=".67" stop-color="#A70D53""")/>><stop offset="1" stop-color="#792A95""")/>></linearGradient>
+  </defs>
+</svg>
